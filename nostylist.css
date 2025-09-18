@@ -1,0 +1,75 @@
+body {
+    background-color: grey;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center; /* по горизонтали */
+    align-items: center;     /* по вертикали */
+    height: 100vh;           /* на всю высоту экрана */
+}
+
+.loginboxik {
+    background-color: darkgrey;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    width: 350px; /* ширина "таблички" */
+    height: 300px;
+    text-align: center;
+}
+
+.loginboxik input {
+    display: block;
+    width: 90%;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 16px;
+}
+.loginboxik button {
+    display: block;
+    width: 97%;
+    margin-bottom: 40px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.loginboxik button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.loginboxik button:hover {
+    background-color: #0056b3;
+}
+
+h1 {
+    display: inline-block;
+    overflow: hidden;          /* скрывает лишний текст */
+    white-space: nowrap;       /* текст в одну строку */
+    border-right: 3px solid black; /* "курсор" */
+    font-size: 40px;
+    animation: typing 3s steps(12);
+}
+
+@keyframes typing {
+    from { width: 0; }        /* начинается с пустой ширины */
+    to { width: 12ch; }       /* количество символов = ch */
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; } /* курсор исчезает в начале и конце */
+    50% { opacity: 1; }       /* курсор виден в середине */
+}
+h1:after {
+    content: '';
+    position: absolute;
+    right: 0;
+    width: 3px;
+    height: 1em;
+    background: black;
+    animation: blink 0.5s step-end;
+}
+
+
+
